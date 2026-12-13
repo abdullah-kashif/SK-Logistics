@@ -1,0 +1,10 @@
+﻿Photo credits (all CC0 / public domain, found via openverse.org)
+hero-1.jpg | Quay cranes Port | cc0 1.0 | https://www.rawpixel.com/image/8732370/photo-image-public-domain-water
+hero-2.jpg | Free cargo container ship image | cc0 1.0 | https://www.rawpixel.com/image/5914676/image-public-domain-business-water
+hero-4.jpg | Containers are lifted container ship | cc0 1.0 | https://www.rawpixel.com/image/8732306/photo-image-public-domain-water
+about-4.jpg | Professional Packaging Systems' Quality Packaging | cc0 1.0 | https://www.rawpixel.com/image/3306981/free-photo-image-truck-warehouse-factory
+customs-2.jpg | Container Stack | cc0 1.0 | https://stocksnap.io/photo/container-stack-NDCVBXJMDJ
+warehouse-1.jpg | Shipment warehouse in action | cc0 1.0 | https://www.rawpixel.com/image/3306469/free-photo-image-forklift-warehouse-goods
+
+air.jpg | Boeing 747 cargo (Cathay Pacific) | Public Domain Mark | https://live.staticflickr.com/65535/52752193088_5c04c787fe_b.jpg
+File names on the site: hero=hero-1, sea=hero-4, about=hero-2, delivery=about-4, customs=customs-2, warehouse=warehouse-1
